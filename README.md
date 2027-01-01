@@ -17,7 +17,7 @@ How 10 animals sound in 50 languages and 30 first words (fruit, colors, parts of
 ## How the rows were checked
 
 1. For each word we opened the entry in dictionaries, or in Unicode CLDR, the open list of names used by phones and computers.
-2. A row is here only when two independent sources give the word with that meaning. Two dictionaries from one publisher count as one source, and two editions of Wiktionary do too.
+2. A row is here only when two independent sources give the word with that meaning. In 25 animal rows, a dictionary gives a longer form or a verb built on the same sound, and the note says so. Two dictionaries from one publisher count as one source, and two editions of Wiktionary do too.
 3. The rows rest only on sites that allow programs, and on old printed dictionaries scanned by the Internet Archive.
 4. We don’t use machine translators, search results or AI answers as sources.
 
@@ -26,7 +26,7 @@ How 10 animals sound in 50 languages and 30 first words (fruit, colors, parts of
 - People who have spoken these languages since childhood haven’t checked the tables yet.
 - The work was done with AI tools that opened the sources and compared the entries.
 - Some sources are dictionaries printed before 1940, so a few words may sound old-fashioned.
-- Not every animal has an imitation in every language. When the dictionaries give only a verb or a name for the sound, like English *neigh*, the note says so.
+- Not every animal has an imitation in every language. When the dictionaries give only a verb or a name for the sound, like English *neigh*, the note says so. That is the case in 222 of the 464 animal rows.
 - Missing pairs are missing because we don’t have two sources yet, not because the word doesn’t exist.
 
 ## Columns
@@ -38,7 +38,7 @@ How 10 animals sound in 50 languages and 30 first words (fruit, colors, parts of
 | `animal` | the animal, in English |
 | `language` | language code; Spanish, Portuguese and Chinese have two versions |
 | `language_name` | name of the language in English |
-| `variant` | 1 for the first form, 2 and more for other forms of the same word |
+| `variant` | 1 for the first form, 2 and more for other words or forms we confirmed |
 | `sound` | the sound, or the word for it, in the usual script |
 | `latin` | reading in Latin letters for other scripts |
 | `source_1` | link to the first source |
@@ -57,7 +57,7 @@ How 10 animals sound in 50 languages and 30 first words (fruit, colors, parts of
 | `item` | the thing, in English (orange-color is the color, orange is the fruit) |
 | `language` | language code; Spanish, Portuguese and Chinese have two versions |
 | `language_name` | name of the language in English |
-| `variant` | 1 for the first form, 2 and more for other forms of the same word |
+| `variant` | 1 for the first form, 2 and more for other words or forms we confirmed |
 | `word` | the word in the usual script |
 | `latin` | reading in Latin letters for other scripts |
 | `source_1` | link to the first source |
