@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this data set, please cite it as below."
+type: dataset
+title: "Animal sounds and first words in many languages"
+abstract: "How 10 animals sound in 50 languages and 30 first words (fruit, colors, parts of the body) in 50 languages. Every row has two independent sources with links and the day they were checked."
+authors:
+  - name: "Woomimoo"
+    website: "https://woomimoo.club"
+version: "1.0"
+date-released: "2027-01-01"
+doi: "10.5281/zenodo.25873973"
+url: "https://woomimoo.club/animal-sounds"
+license: CC-BY-SA-4.0
+keywords:
+  - onomatopoeia
+  - animal sounds
+  - vocabulary
+  - languages
+  - children
